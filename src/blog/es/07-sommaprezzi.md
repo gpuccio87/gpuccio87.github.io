@@ -36,4 +36,6 @@ Una búsqueda en Trovaprezzi puede mezclar formatos distintos: comprimidos y sup
 
 Sommaprezzi no recoge ni envía ningún dato: la cesta se queda en tu navegador. Los precios y los gastos de envío son los que las tiendas declaran a Trovaprezzi, así que antes de pagar conviene comprobar el total en la cesta de la tienda. Es gratuita, independiente y no está afiliada a Trovaprezzi.
 
+Se instala desde la [Chrome Web Store](https://chromewebstore.google.com/detail/sommaprezzi/ebkcnnchnnbpfddigkanmcjbjapdapnb).
+
 Encontráis la ficha del proyecto [en el portfolio](portfolio-30.html) (la extensión está en italiano): probadla con la próxima compra de farmacia y decidme cuánto os ha ahorrado.

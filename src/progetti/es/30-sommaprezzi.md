@@ -24,3 +24,5 @@ Trovaprezzi dice dónde cuesta menos un solo producto. Pero cuando los productos
 Si conviene repartir el pedido entre dos o más tiendas lo dice, con qué comprar en cada una y cuánto ahorras respecto a la mejor tienda única. No es una estimación: la extensión prueba todas las formas de repartir la cesta y tiene en cuenta los umbrales de envío gratuito y los pedidos mínimos. Cuando una búsqueda mezcla formatos distintos, un filtro sobre el nombre de la oferta (por ejemplo «compresse -supposte», comprimidos pero no supositorios) indica qué ofertas contar.
 
 La cesta se queda guardada en el navegador y la extensión solo funciona en las páginas de Trovaprezzi que abres tú. Los precios y los gastos de envío son los que declaran las tiendas: antes de pagar conviene comprobar el total en la cesta de la tienda. Es un proyecto independiente, no afiliado a Trovaprezzi.
+
+Se instala gratis desde la <a href="https://chromewebstore.google.com/detail/sommaprezzi/ebkcnnchnnbpfddigkanmcjbjapdapnb" target="_blank">Chrome Web Store</a>, y funciona también en Edge y Brave.

@@ -36,4 +36,6 @@ Una ricerca su Trovaprezzi può mescolare formati diversi: compresse e supposte,
 
 Sommaprezzi non raccoglie e non invia nessun dato: il carrello resta nel tuo browser. Prezzi e spedizioni sono quelli che i negozi dichiarano a Trovaprezzi, quindi prima di pagare conviene controllare il totale nel carrello del negozio. È gratuita, indipendente e non affiliata a Trovaprezzi.
 
+Si installa dal [Chrome Web Store](https://chromewebstore.google.com/detail/sommaprezzi/ebkcnnchnnbpfddigkanmcjbjapdapnb).
+
 Trovate la scheda del progetto [nel portfolio](portfolio-30.html): provatela con la prossima spesa in farmacia e ditemi quanto vi ha fatto risparmiare.
