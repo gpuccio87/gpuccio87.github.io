@@ -36,4 +36,6 @@ Une recherche sur Trovaprezzi peut mélanger des formats différents : comprimé
 
 Sommaprezzi ne collecte et n'envoie aucune donnée : le panier reste dans votre navigateur. Les prix et les frais de livraison sont ceux que les boutiques déclarent à Trovaprezzi ; avant de payer, mieux vaut donc vérifier le total dans le panier de la boutique. Elle est gratuite, indépendante et non affiliée à Trovaprezzi.
 
+Elle s'installe depuis le [Chrome Web Store](https://chromewebstore.google.com/detail/sommaprezzi/ebkcnnchnnbpfddigkanmcjbjapdapnb).
+
 Vous trouverez la fiche du projet [dans le portfolio](portfolio-30.html) (l'extension est en italien) : essayez-la pour votre prochaine commande en pharmacie et dites-moi combien elle vous a fait économiser.

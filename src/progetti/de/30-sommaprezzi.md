@@ -24,3 +24,5 @@ Trovaprezzi zeigt, wo ein einzelnes Produkt am günstigsten ist. Braucht man abe
 Lohnt es sich, die Bestellung auf zwei oder mehr Shops aufzuteilen, sagt die Erweiterung das, samt was wo zu kaufen ist und wie viel man gegenüber dem besten einzelnen Shop spart. Das ist keine Schätzung: Sie probiert alle Aufteilungen des Warenkorbs durch und berücksichtigt Schwellen für kostenlosen Versand und Mindestbestellwerte. Mischt eine Suche verschiedene Darreichungsformen, legt ein Filter auf den Angebotsnamen (zum Beispiel „compresse -supposte“, Tabletten, aber keine Zäpfchen) fest, welche Angebote zählen.
 
 Der Warenkorb bleibt im Browser gespeichert, und die Erweiterung läuft nur auf den Trovaprezzi-Seiten, die man selbst öffnet. Preise und Versandkosten sind die von den Shops angegebenen: Vor dem Bezahlen sollte man die Summe im Warenkorb des Shops prüfen. Ein unabhängiges Projekt, nicht mit Trovaprezzi verbunden.
+
+Sie lässt sich kostenlos aus dem <a href="https://chromewebstore.google.com/detail/sommaprezzi/ebkcnnchnnbpfddigkanmcjbjapdapnb" target="_blank">Chrome Web Store</a> installieren und läuft auch in Edge und Brave.

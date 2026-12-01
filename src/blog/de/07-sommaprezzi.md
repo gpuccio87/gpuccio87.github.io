@@ -36,4 +36,6 @@ Eine Suche auf Trovaprezzi kann verschiedene Darreichungsformen mischen: Tablett
 
 Sommaprezzi sammelt und überträgt keine Daten: Der Warenkorb bleibt in deinem Browser. Preise und Versandkosten sind die, die die Shops bei Trovaprezzi angeben; vor dem Bezahlen sollte man deshalb die Summe im Warenkorb des Shops prüfen. Die Erweiterung ist kostenlos, unabhängig und nicht mit Trovaprezzi verbunden.
 
+Installieren lässt sie sich aus dem [Chrome Web Store](https://chromewebstore.google.com/detail/sommaprezzi/ebkcnnchnnbpfddigkanmcjbjapdapnb).
+
 Die Projektseite findet ihr [im Portfolio](portfolio-30.html) (die Erweiterung ist auf Italienisch): Probiert sie bei der nächsten Apothekenbestellung aus und sagt mir, wie viel sie euch gespart hat.

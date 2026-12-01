@@ -24,3 +24,5 @@ Trovaprezzi indique où un produit seul coûte le moins cher. Mais quand il en f
 S'il est plus avantageux de répartir la commande entre deux boutiques ou plus, l'extension le dit, avec ce qu'il faut acheter où et l'économie par rapport à la meilleure boutique unique. Ce n'est pas une estimation : elle essaie toutes les façons de répartir le panier et tient compte des seuils de livraison gratuite et des minimums de commande. Quand une recherche mélange des formats différents, un filtre sur le nom de l'offre (par exemple « compresse -supposte », comprimés mais pas suppositoires) indique quelles offres compter.
 
 Le panier reste enregistré dans le navigateur et l'extension ne fonctionne que sur les pages de Trovaprezzi que vous ouvrez vous-même. Les prix et les frais de livraison sont ceux déclarés par les boutiques : avant de payer, vérifiez le total dans le panier de la boutique. C'est un projet indépendant, non affilié à Trovaprezzi.
+
+Elle s'installe gratuitement depuis le <a href="https://chromewebstore.google.com/detail/sommaprezzi/ebkcnnchnnbpfddigkanmcjbjapdapnb" target="_blank">Chrome Web Store</a>, et fonctionne aussi sur Edge et Brave.

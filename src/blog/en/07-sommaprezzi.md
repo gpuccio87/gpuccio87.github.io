@@ -36,4 +36,6 @@ A Trovaprezzi search can mix different formats: tablets and suppositories, packs
 
 Sommaprezzi collects nothing and sends nothing: the basket stays in your browser. Prices and shipping fees are the ones the shops declare to Trovaprezzi, so check the total in the shop's own basket before you pay. It's free, independent and not affiliated with Trovaprezzi.
 
+You can install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/sommaprezzi/ebkcnnchnnbpfddigkanmcjbjapdapnb).
+
 You'll find the project page [in the portfolio](portfolio-30.html) (the extension is in Italian): try it on your next pharmacy order and tell me how much it saved you.
