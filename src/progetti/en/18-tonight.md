@@ -28,4 +28,4 @@ Every film has its own page, and so does every director and actor, with their fu
 
 There's also a social side: friends via invite codes, a comparison between two people's DNA, and "What are we watching Tonight?", a three-step movie night where you choose who's coming and when, everyone votes on mood and constraints, even straight from the email invite, and Tonight suggests the film to watch together. It connects to the user's Plex, Jellyfin, Radarr and Sonarr, and the interface is in six languages and works on phones too.
 
-The service runs in Docker on an ARM cloud server, with a PostgreSQL database, automatic deployment and an admin page; for now it's in invite-only beta at tonight.gabrielepucciarelli.com.
+The service runs in Docker on an ARM cloud server, with a PostgreSQL database, automatic deployment and an admin page; for now it's in invite-only beta at <a href="https://tonight.gabrielepucciarelli.com" target="_blank">tonight.gabrielepucciarelli.com</a>.

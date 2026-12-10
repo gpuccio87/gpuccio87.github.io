@@ -23,3 +23,5 @@ Cashback funktioniert nur, wenn man vor dem Kauf darüber geht, und ein Rabattco
 Die Rabattcodes, die per E-Mail kommen, speicherst du einmal, mit Wert und Ablaufdatum, und sie erscheinen von selbst wieder auf der Website, für die sie gelten, noch vor jedem anderen Angebot. Ab sieben Tagen vor Ablauf erinnert dich Ca$hy; am Tag danach löscht es den abgelaufenen Code von selbst. Die Codes synchronisieren sich über das Google-Konto zwischen deinen Browsern und werden an keinen Server geschickt.
 
 Auf Websites ohne Angebote führt es keinen Code aus, und es lässt sich für eine Seite, für die Sitzung oder für immer auf einer Website stummschalten. Im Katalog stehen über 3.150 Shops, die alle 24 Stunden aktualisiert werden.
+
+Sie steht nicht im Chrome Web Store: Man lädt sie von <a href="https://software.gabrielepucciarelli.com/cashy.html" target="_blank">dieser Seite</a> herunter und installiert sie in einer Minute von Hand, auch in Edge, Brave und anderen Chromium-Browsern.

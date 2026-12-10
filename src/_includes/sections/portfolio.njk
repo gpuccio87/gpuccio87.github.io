@@ -10,6 +10,9 @@
                       <!-- Portfolio Content -->
                       <div class="portfolio-content">
 
+                        {%- if portfolio.software_note %}
+                        <p class="portfolio-note">{{ portfolio.software_note | safe }}</p>
+                        {%- endif %}
                         <ul class="portfolio-filters">
                           {%- for f in portfolio.filters %}
                           <li{% if loop.first %} class="active"{% endif %}>

@@ -23,3 +23,5 @@ Le cashback ne fonctionne que si l'on passe par lui avant d'acheter, et un code 
 Les codes promo reçus par e-mail, vous les enregistrez une fois, avec leur valeur et leur date d'expiration, et ils réapparaissent d'eux-mêmes sur le site concerné, avant toute autre offre. Sept jours avant l'expiration, Ca$hy vous prévient ; le lendemain, il supprime lui-même le code expiré. Les codes se synchronisent entre vos navigateurs via votre compte Google et ne sont envoyés à aucun serveur.
 
 Sur les sites sans offre, il n'exécute aucun code, et on peut le faire taire pour une page, pour la session ou pour toujours sur un site. Le catalogue compte plus de 3 150 boutiques, mises à jour toutes les 24 heures.
+
+Elle n'est pas sur le Chrome Web Store : on la télécharge depuis <a href="https://software.gabrielepucciarelli.com/cashy.html" target="_blank">cette page</a> et on la charge à la main en une minute, aussi sur Edge, Brave et les autres navigateurs basés sur Chromium.
