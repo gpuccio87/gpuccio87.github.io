@@ -23,3 +23,5 @@ Il cashback funziona solo se ci passi prima di comprare, e un codice sconto solo
 I codici sconto che ti arrivano per email li salvi una volta, con valore e scadenza, e ricompaiono da soli sul sito a cui servono, prima di ogni altra offerta. Da sette giorni prima della scadenza Ca$hy ti avvisa; il giorno dopo cancella da sé il codice scaduto. I codici si sincronizzano fra i tuoi browser tramite l'account Google e non vengono inviati a nessun server.
 
 Sui siti senza offerte non esegue alcun codice, e si può zittire per una pagina, per la sessione o per sempre su un sito. In catalogo ci sono oltre 3.150 negozi, aggiornati ogni 24 ore.
+
+Non è sul Chrome Web Store: si scarica da <a href="https://software.gabrielepucciarelli.com/cashy.html" target="_blank">questa pagina</a> e si carica a mano in un minuto, anche su Edge, Brave e gli altri browser basati su Chromium.

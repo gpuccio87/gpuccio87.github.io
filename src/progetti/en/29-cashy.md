@@ -23,3 +23,5 @@ Cashback only works if you go through it before you buy, and a discount code onl
 The discount codes you get by email you save once, with their value and expiry date, and they reappear by themselves on the site they're for, ahead of any other offer. From seven days before the expiry date Ca$hy reminds you; the day after, it deletes the expired code by itself. Codes sync between your browsers through your Google account and are never sent to any server.
 
 On sites without offers it runs no code at all, and it can be silenced for one page, for the session or for good on a given site. The catalogue has more than 3,150 shops, updated every 24 hours.
+
+It isn't on the Chrome Web Store: you download it from <a href="https://software.gabrielepucciarelli.com/cashy.html" target="_blank">this page</a> and load it by hand in a minute, in Edge, Brave and other Chromium-based browsers too.

@@ -1,6 +1,7 @@
 it:
   title: Portfolio
   all_label: Tutti
+  software_note: 'Tutti i miei software in uso, con i link per aprirli o installarli: <a href="https://software.gabrielepucciarelli.com" target="_blank">software.gabrielepucciarelli.com</a>'
   filters:
   - group: all
     label: Tutti
@@ -239,6 +240,7 @@ it:
 en:
   title: Portfolio
   all_label: All
+  software_note: 'All my software in use, with links to open or install it: <a href="https://software.gabrielepucciarelli.com" target="_blank">software.gabrielepucciarelli.com</a>'
   filters:
   - group: all
     label: All
@@ -477,6 +479,7 @@ en:
 es:
   title: Portfolio
   all_label: Todos
+  software_note: 'Todo mi software en uso, con los enlaces para abrirlo o instalarlo: <a href="https://software.gabrielepucciarelli.com" target="_blank">software.gabrielepucciarelli.com</a>'
   filters:
   - group: all
     label: Todos
@@ -715,6 +718,7 @@ es:
 fr:
   title: Portfolio
   all_label: Tous
+  software_note: 'Tous mes logiciels en service, avec les liens pour les ouvrir ou les installer : <a href="https://software.gabrielepucciarelli.com" target="_blank">software.gabrielepucciarelli.com</a>'
   filters:
   - group: all
     label: Tous
@@ -953,6 +957,7 @@ fr:
 de:
   title: Portfolio
   all_label: Alle
+  software_note: 'Alle meine Programme im Einsatz, mit Links zum Öffnen oder Installieren: <a href="https://software.gabrielepucciarelli.com" target="_blank">software.gabrielepucciarelli.com</a>'
   filters:
   - group: all
     label: Alle

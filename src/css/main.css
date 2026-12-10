@@ -1517,6 +1517,11 @@ textarea.form-control, textarea.form-control:focus {
 
 
 /* --- Portfolio --- */
+.portfolio-note {
+  text-align: center;
+  margin: 0 0 20px;
+}
+
 .portfolio-filters {
   margin-bottom: 30px;
 }

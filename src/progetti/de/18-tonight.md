@@ -28,4 +28,4 @@ Jeder Film hat eine eigene Seite, ebenso jeder Regisseur und Schauspieler, mit d
 
 Dazu kommt ein sozialer Teil: Freunde per Einladungscode, der Vergleich der DNA zweier Personen und "What are we watching Tonight?", der Filmabend in drei Schritten: Man wählt, mit wem und wann, alle stimmen über Stimmung und Vorgaben ab, auch direkt aus der Einladung per E-Mail, und Tonight schlägt den Film vor, den man gemeinsam schaut. Tonight verbindet sich mit Plex, Jellyfin, Radarr und Sonarr des Nutzers, und die Oberfläche ist in sechs Sprachen verfügbar und funktioniert auch auf dem Handy.
 
-Der Dienst läuft in Docker auf einem ARM-Cloud-Server, mit PostgreSQL-Datenbank, automatischem Deployment und einer Administrationsseite; vorerst ist er als Beta nur auf Einladung unter tonight.gabrielepucciarelli.com erreichbar.
+Der Dienst läuft in Docker auf einem ARM-Cloud-Server, mit PostgreSQL-Datenbank, automatischem Deployment und einer Administrationsseite; vorerst ist er als Beta nur auf Einladung unter <a href="https://tonight.gabrielepucciarelli.com" target="_blank">tonight.gabrielepucciarelli.com</a> erreichbar.

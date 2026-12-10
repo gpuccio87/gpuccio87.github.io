@@ -233,6 +233,7 @@ collections:
         fields:
           - {name: title, label: Titolo sezione, widget: string, i18n: true}
           - {name: all_label, label: Etichetta filtro “tutti”, widget: string, i18n: true}
+          - {name: software_note, label: Nota sul sito dei software, widget: string, required: false, i18n: true, hint: "Riga sopra i filtri; accetta un link HTML."}
           - name: filters
             label: Filtri
             widget: list

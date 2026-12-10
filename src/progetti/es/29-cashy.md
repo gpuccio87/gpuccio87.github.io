@@ -23,3 +23,5 @@ El cashback solo funciona si pasas por él antes de comprar, y un código de des
 Los códigos de descuento que te llegan por email los guardas una vez, con su valor y su caducidad, y reaparecen solos en la web donde sirven, antes que cualquier otra oferta. Desde siete días antes de la caducidad Ca$hy te avisa; al día siguiente borra solo el código caducado. Los códigos se sincronizan entre tus navegadores a través de la cuenta de Google y no se envían a ningún servidor.
 
 En las webs sin ofertas no ejecuta ningún código, y se puede silenciar para una página, para la sesión o para siempre en una web. El catálogo tiene más de 3.150 tiendas, actualizadas cada 24 horas.
+
+No está en la Chrome Web Store: se descarga desde <a href="https://software.gabrielepucciarelli.com/cashy.html" target="_blank">esta página</a> y se carga a mano en un minuto, también en Edge, Brave y los demás navegadores basados en Chromium.
